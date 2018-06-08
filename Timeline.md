@@ -5,3 +5,6 @@ Arrival day
 
 **10. May**
 Daniel arrived
+
+**17. May**
+Point 7.0 conference – http://archive.is/Zir14

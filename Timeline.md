@@ -1,7 +1,7 @@
 Timeline of the residency
 
 **07. May**
-Arrival day
+Arrival day - Beginning of residency
 
 **10. May**
 Daniel arrived

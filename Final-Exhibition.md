@@ -12,3 +12,7 @@ This project is inspired by close encounters with young actors in the contempora
 
 ### APK file for Android
 [Download](https://github.com/OAResidencies/Sarajevo2018/raw/master/Final%20Exhibition/bucket.apk) - SHA256: 67e1db7bfd674b296bfa2870b92bb606b58e656edc86c2619a8f857bb4bcd426
+
+### 360° Video
+
+*Coming soon*

@@ -8,3 +8,6 @@ Daniel arrived
 
 **17. May**
 Point 7.0 conference – http://archive.is/Zir14
+
+**3. June**
+Final exhibition - End of residency

@@ -1,6 +1,8 @@
 A final exhibition of some of the projects that were worked on during the residency was conducted in Sarajevo on the 3rd of June. Four projects where exhibited, all of which used virtual reality as a medium.
 
-## ASMR – Lia Carreira
+## White Cube / The House on Top of the Hill – Lia Carreira
+
+White Cube (The House on Top of the Hill) is a VR installation in which a voice over using ASMR (Autonomous Sensory Meridian Response) techniques narrates the everyday practices of the 2018 Oberrō Artist-Run Residency in Sarajevo. The scene is set within a white cube – the epitomical space of contemporary art exhibitions – which overlays the existing exhibition space set in Sarajevo during the residency.
 
 ## ??? – Alex Yang
 
